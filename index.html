@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LjTestTools</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 左侧导航栏 -->
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h1>老江测试工具</h1>
+                <button id="toggle-sidebar" class="toggle-btn">
+                    <span class="toggle-icon">☰</span>
+                </button>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="nav-item">
+                        <div class="nav-link" data-target="person-generator">
+                            <span class="nav-icon">👤</span>
+                            <span class="nav-text">人员数据生成器</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-link" data-target="json-formatter">
+                            <span class="nav-icon">🔧</span>
+                            <span class="nav-text">JSON 格式化</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-link" data-target="text-helper">
+                            <span class="nav-icon">📝</span>
+                            <span class="nav-text">文本处理助手</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-link" data-target="url-parser">
+                            <span class="nav-icon">🔗</span>
+                            <span class="nav-text">URL 解析工具</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-link" data-target="text-diff">
+                            <span class="nav-icon">🔍</span>
+                            <span class="nav-text">文本差异对比</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-link" data-target="timestamp-converter">
+                            <span class="nav-icon">⏰</span>
+                            <span class="nav-text">时间戳转换</span>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-link" data-target="more">
+                            <span class="nav-icon">🧰</span>
+                            <span class="nav-text">更多工具集</span>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- 主内容区域 -->
+        <main class="main-content">
+            <div class="content-wrapper">
+                <!-- 人员数据生成器模块 -->
+                <section id="person-generator" class="module">
+                    <h2>人员数据生成器</h2>
+                    <div class="module-content">
+                        <!-- 内容将通过 JavaScript 填充 -->
+                    </div>
+                </section>
+
+                <!-- JSON 格式化模块 -->
+                <section id="json-formatter" class="module">
+                    <h2>JSON 格式化</h2>
+                    <div class="module-content">
+                        <!-- 内容将通过 JavaScript 填充 -->
+                    </div>
+                </section>
+
+                <!-- 文本处理助手模块 -->
+                <section id="text-helper" class="module">
+                    <h2>文本处理助手</h2>
+                    <div class="module-content">
+                        <!-- 内容将通过 JavaScript 填充 -->
+                    </div>
+                </section>
+
+                <!-- URL 解析工具模块 -->
+                <section id="url-parser" class="module">
+                    <h2>URL 解析工具</h2>
+                    <div class="module-content">
+                        <!-- 内容将通过 JavaScript 填充 -->
+                    </div>
+                </section>
+
+                <!-- 文本差异对比模块 -->
+                <section id="text-diff" class="module">
+                    <h2>文本差异对比</h2>
+                    <div class="module-content">
+                        <!-- 内容将通过 JavaScript 填充 -->
+                    </div>
+                </section>
+
+                <!-- 时间戳转换模块 -->
+                <section id="timestamp-converter" class="module">
+                    <h2>时间戳转换</h2>
+                    <div class="module-content">
+                        <!-- 内容将通过 JavaScript 填充 -->
+                    </div>
+                </section>
+
+                <!-- 更多工具集模块 -->
+                <section id="more" class="module">
+                    <h2>更多工具集</h2>
+                    <div class="module-content">
+                        <div class="bio-card">
+                            <div class="bio-content">
+                                <div class="bio-left">
+                                    <h3 class="bio-name">测试老江</h3>
+                                    <p class="bio-title">10年+高级测开 | 效能工程师</p>
+                                    <p class="bio-desc">帮你如何自学测试开发</p>
+                                    <p>专注测试效能提升，分享自动化测试、性能测试、测试开发相关知识和小技巧。</p>
+                                    <p>定期更新测试工具、实战经验和学习方法，助力测试工程师成长进阶。</p>
+                                </div>
+                                <div class="bio-right">
+                                    <img src="laojiang.png" alt="测试老江" class="bio-photo" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22 viewBox=%220 0 120 120%22><circle cx=%2260%22 cy=%2260%22 r=%2250%22 fill=%22%23ddd%22/></svg>';">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tools-preview">
+                            <h4>即将上线的工具</h4>
+                            <ul class="coming-soon">
+                                <li><span class="icon">📊</span> 飞书Bug统计工具</li>
+                                <li><span class="icon">⚙️</span> 接口自动测试工具</li>
+                                <li><span class="icon">🧪</span> 测试用例生成器</li>
+                                <li><span class="icon">🔐</span> 加密解密工具</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/modules/personGenerator.js"></script>
+    <script src="js/modules/jsonFormatter.js"></script>
+    <script src="js/modules/textHelper.js"></script>
+    <script src="js/modules/urlParser.js"></script>
+    <script src="js/modules/diff.js"></script>
+    <script src="js/modules/timeConverter.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
